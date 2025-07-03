@@ -8,7 +8,7 @@ Tokenization is the process of splitting raw text into meaningful units (“toke
 - **Custom rule-based tokenizers**
 
 ---
-## 1. Simple Regex Tokenizer
+## 1. Simple Regex Tokenizer (#Simple Regex Tokenizer)
 
 A Simple Regex Tokenizer is a straightforward technique used in Natural Language Processing (NLP) to split text into individual tokens (such as words or punctuation marks) using regular expressions (regex). This method is often used as a quick and efficient way to preprocess text for further analysis.
 
