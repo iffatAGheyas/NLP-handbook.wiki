@@ -61,7 +61,7 @@ if __name__ == "__main__":
         print(f"{repr(t):>5} → {result}")
 ```
 
-**### Output:**
+### **Output:**
 
 
 ![image](https://github.com/user-attachments/assets/05bdc02d-87e6-436a-9b7a-a462980b5e19)
