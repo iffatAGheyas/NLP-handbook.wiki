@@ -117,3 +117,6 @@ print(nfa.accepts('abb'))   # False
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/daa62b1e-5aa5-4dc1-a430-93753d69ceb2)
+
+
+Continue to [1.4 Basic Syntax: Phrase Structure Trees]()
