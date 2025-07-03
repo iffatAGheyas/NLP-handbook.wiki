@@ -97,3 +97,8 @@ for text in ["free money now", "lunch tomorrow"]:
     print(f"'{text}' → {predict(text)}")
 ```
 ![image](https://github.com/user-attachments/assets/ebce3927-81d0-4cce-8ebc-a88d634aef69)
+
+Continue to [Module 2: Probability and Statistics for NLP]()
+
+Copy
+Edit
