@@ -50,6 +50,7 @@ if __name__ == "__main__":
     print("\nTokens:")
     print(tokens)
 ```
+### Outputs
 ![image](https://github.com/user-attachments/assets/f2eb6bb0-b4e3-4ee3-8b2e-3c3d4c2190de)
 
 ## 2. Enhanced Regex for Contractions & URLs
@@ -94,6 +95,7 @@ if __name__ == "__main__":
     print("\nTokens:")
     print(tokens)
 ```
+### Outputs
 ![image](https://github.com/user-attachments/assets/5fd4cdeb-7281-40e1-b7f1-12eb0830f1d1)
 
 ## 3. NLTK’s `word_tokenize`
@@ -109,6 +111,6 @@ tokens = word_tokenize(text)
 print(tokens)
 
 ```
-###Outputs:
+### Outputs
 ![image](https://github.com/user-attachments/assets/58f942a8-59d6-4b53-a877-033ac28465d3)
 
