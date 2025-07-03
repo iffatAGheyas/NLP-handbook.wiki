@@ -23,3 +23,47 @@ A bound morpheme attached to a stem to modify its meaning or function.
 
 - [**Lemmatization**](Lemmatization)  
   Uses vocabulary and part-of-speech (POS) tags to return the dictionary or canonical form of a word (lemma), ensuring valid words.
+
+## 1. Rule-Based Stemmer (Toy Example)
+
+A simple stemmer that strips common English suffixes:
+
+```python
+# simple_stemmer_demo.ipynb
+
+# 1. Define the stemmer
+def simple_stemmer(word):
+    """Strip common suffixes if word length remains ≥ 3."""
+    for suffix in ('ing', 'ly', 'ed', 'ness', 's'):
+        if word.endswith(suffix) and len(word) - len(suffix) >= 3:
+            return word[:-len(suffix)]
+    return word
+
+# 2. Sample paragraph
+paragraph = (
+    "Learning natural language processing can be challenging, "
+    "especially when understanding the underlying patterns requires "
+    "careful thinking and extensive testing. However, with consistent "
+    "practice and thoughtful analysis, researchers and students alike "
+    "find themselves improving steadily and achieving success."
+)
+
+# 3. Tokenise into words (simple split, stripping punctuation)
+import string
+
+tokens = []
+for raw in paragraph.split():
+    # Remove surrounding punctuation and convert to lowercase
+    token = raw.strip(string.punctuation).lower()
+    if token:
+        tokens.append(token)
+
+# 4. Stem each token
+stems = [simple_stemmer(tok) for tok in tokens]
+
+# 5. Display results
+print(f"{'Original':<15} → Stemmed")
+print("-" * 28)
+for orig, stem in zip(tokens, stems):
+    print(f"{orig:<15} → {stem}")
+```
