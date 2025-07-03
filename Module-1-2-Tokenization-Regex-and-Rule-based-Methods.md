@@ -94,5 +94,6 @@ if __name__ == "__main__":
     print("\nTokens:")
     print(tokens)
 ```
-![image](https://github.com/user-attachments/assets/fdafc078-140f-40d6-8219-882d2133c50a)
+![image](https://github.com/user-attachments/assets/5fd4cdeb-7281-40e1-b7f1-12eb0830f1d1)
+
 
