@@ -25,7 +25,33 @@ A Simple Regex Tokenizer is a straightforward technique used in Natural Language
 
 A common pattern is ``\w+``, which matches sequences of word characters, or ``\W+``, which matches sequences of non-word characters. By splitting on these patterns, you can extract words and punctuation as separate tokens.  
 
-**Example**
+# simple_regex_tokenizer_demo.py
+```python
+import re
 
-Suppose you have the following sentence:
+def simple_regex_tokenize(text):
+    """
+    Split text into tokens of word characters or standalone non-whitespace symbols.
+    
+    :param text: Input string to tokenize.
+    :return: List of token strings.
+    """
+    # \w+ matches one or more word characters (letters, digits, underscore)
+    # [^\w\s] matches any single character that is neither a word character nor whitespace
+    return re.findall(r"\w+|[^\w\s]", text)
+
+if __name__ == "__main__":
+    # 1. Sample text
+    text = "Hello, NLP world! Let's tokenize: words & punctuation."
+    
+    # 2. Tokenise
+    tokens = simple_regex_tokenize(text)
+    
+    # 3. Display results
+    print("Original text:")
+    print(text)
+    print("\nTokens:")
+    print(tokens)
+```
+![image](https://github.com/user-attachments/assets/f2eb6bb0-b4e3-4ee3-8b2e-3c3d4c2190de)
 
