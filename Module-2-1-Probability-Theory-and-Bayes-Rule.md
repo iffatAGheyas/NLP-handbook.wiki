@@ -50,3 +50,50 @@ if __name__ == "__main__":
 **Output:**
 
 ![image](https://github.com/user-attachments/assets/7d93810a-88d6-4957-a92c-0771dba30848)
+
+## 2. Example: Naïve Bayes Text Classification
+
+A toy Naïve Bayes classifier for two classes (“spam” vs. “ham”) using word frequencies:
+```python
+import math
+from collections import Counter
+
+# Toy training data
+docs = [
+    ("spam", "limited time offer win money now"),
+    ("ham",  "meet me for lunch tomorrow"),
+    ("spam", "win a free ticket"),
+    ("ham",  "project meeting at 10 am"),
+]
+
+# Estimate priors and likelihoods
+labels, texts = zip(*docs)
+prior = {lab: count/len(labels) for lab, count in Counter(labels).items()}
+word_counts = {lab: Counter() for lab in prior}
+total_words = {lab: 0 for lab in prior}
+
+for lab, text in docs:
+    tokens = text.split()
+    word_counts[lab].update(tokens)
+    total_words[lab] += len(tokens)
+
+vocab_size = len({w for cnt in word_counts.values() for w in cnt})
+
+def predict(text):
+    tokens = text.split()
+    scores = {}
+    for lab in prior:
+        # log P(label)
+        score = math.log(prior[lab])
+        # add log P(word|label) with Laplace smoothing
+        for t in tokens:
+            word_prob = (word_counts[lab][t] + 1) / (total_words[lab] + vocab_size)
+            score += math.log(word_prob)
+        scores[lab] = score
+    return max(scores, key=scores.get)
+
+# Demo
+for text in ["free money now", "lunch tomorrow"]:
+    print(f"'{text}' → {predict(text)}")
+```
+![image](https://github.com/user-attachments/assets/ebce3927-81d0-4cce-8ebc-a88d634aef69)
