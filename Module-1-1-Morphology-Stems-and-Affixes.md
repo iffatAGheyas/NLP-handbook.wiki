@@ -67,3 +67,4 @@ print("-" * 28)
 for orig, stem in zip(tokens, stems):
     print(f"{orig:<15} → {stem}")
 ```
+![image](https://github.com/user-attachments/assets/56bb44c4-0884-49cb-a799-fcd089832592)
