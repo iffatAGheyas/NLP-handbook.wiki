@@ -141,6 +141,6 @@ print(lemmatizer.lemmatize('studies',  pos='n'))  # → study
 ```
 ![image](https://github.com/user-attachments/assets/a4d59add-52c2-46b9-9730-4aa98f3f6f95)
 
-Next: Continue to [1.2 Tokenization: Regex & Rule-based Methods] (Module 1 2 Tokenization Regex and Rule based Methods)
+Next: Continue to [1.2 Tokenization: Regex & Rule-based Methods] (https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-1-2-Tokenization-Regex-and-Rule-based-Methods)
 
 
