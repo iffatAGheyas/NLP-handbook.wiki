@@ -98,7 +98,5 @@ for text in ["free money now", "lunch tomorrow"]:
 ```
 ![image](https://github.com/user-attachments/assets/ebce3927-81d0-4cce-8ebc-a88d634aef69)
 
-Continue to [Module 2: Probability and Statistics for NLP]()
+Continue to [Module 2: Probability and Statistics for NLP](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-2-2-N-gram-Language-Models-and-Smoothing)
 
-Copy
-Edit
