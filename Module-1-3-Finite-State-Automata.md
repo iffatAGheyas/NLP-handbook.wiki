@@ -66,10 +66,4 @@ if __name__ == "__main__":
 
 ![image](https://github.com/user-attachments/assets/05bdc02d-87e6-436a-9b7a-a462980b5e19)
 
-## 2. Visualizing Your FSA
-
-For presentations, draw your state-diagram (e.g. in draw.io or yEd):
-
-![DFA for strings ending in “01”](images/module1_3_dfa_ending01.png)
-
-Save the diagram as `images/module1_3_dfa_ending01.png` in your repo.
+## 2. Extending to NFAs
