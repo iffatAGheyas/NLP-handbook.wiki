@@ -60,3 +60,5 @@ if __name__ == "__main__":
         result = dfa.accepts(t)
         print(f"{repr(t):>5} → {result}")
 ```
+### Output
+![image](https://github.com/user-attachments/assets/7941c13c-a6e6-46a8-a001-790774c0c7d6)
