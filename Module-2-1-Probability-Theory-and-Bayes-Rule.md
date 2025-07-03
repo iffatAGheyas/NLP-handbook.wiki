@@ -46,5 +46,7 @@ if __name__ == "__main__":
     print(f"P('offer')                 = {p_word:.3f}")
     print(f"P(Spam | 'offer')          = {p_spam_given_word:.3f}")
 ```
-Output:
+
+**Output:**
+
 ![image](https://github.com/user-attachments/assets/7d93810a-88d6-4957-a92c-0771dba30848)
