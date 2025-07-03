@@ -115,3 +115,5 @@ print(nfa.accepts('aba'))   # True
 print(nfa.accepts('abb'))   # False
 
 ```
+### Output:
+![image](https://github.com/user-attachments/assets/daa62b1e-5aa5-4dc1-a430-93753d69ceb2)
