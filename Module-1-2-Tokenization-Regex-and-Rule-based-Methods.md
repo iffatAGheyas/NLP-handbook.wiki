@@ -22,7 +22,7 @@ A Simple Regex Tokenizer is a straightforward technique used in Natural Language
 
 A common pattern is ``\w+``, which matches sequences of word characters, or ``\W+``, which matches sequences of non-word characters. By splitting on these patterns, you can extract words and punctuation as separate tokens.
 
-# simple_regex_tokenizer_demo.py
+### simple_regex_tokenizer_demo.py
 ```python
 import re
 
@@ -51,4 +51,48 @@ if __name__ == "__main__":
     print(tokens)
 ```
 ![image](https://github.com/user-attachments/assets/f2eb6bb0-b4e3-4ee3-8b2e-3c3d4c2190de)
+
+## 2. Enhanced Regex for Contractions & URLs
+
+Handle contractions (e.g. “don’t”) and preserve URLs or hashtags:
+```python
+# enhanced_regex_tokenizer_demo.py
+
+import re
+
+def enhanced_regex_tokenize(text):
+    """
+    Tokenize text into:
+      - URLs (http/https)
+      - Twitter‐style mentions (@user)
+      - Hashtags (#tag)
+      - Words with optional contractions (e.g. don't, it's)
+      - Numbers (including decimals)
+      - Any other single non-space character (punctuation, symbols)
+    """
+    pattern = r"""
+      https?://\S+             # URLs
+      |@[A-Za-z0-9_]+          # mentions
+      |#[A-Za-z0-9_]+          # hashtags
+      |[A-Za-z]+(?:'[A-Za-z]+)?# words with optional apostrophe
+      |\d+(?:\.\d+)?           # integers or decimals
+      |[^\s\w]                 # any other single non-space character
+    """
+    tokenizer = re.compile(pattern, re.VERBOSE)
+    return tokenizer.findall(text)
+
+if __name__ == "__main__":
+    # Sample text
+    text = "Check out https://example.com, it's awesome! #NLP @user"
+    
+    # Tokenise
+    tokens = enhanced_regex_tokenize(text)
+    
+    # Display results
+    print("Original text:")
+    print(text)
+    print("\nTokens:")
+    print(tokens)
+```
+![image](https://github.com/user-attachments/assets/fdafc078-140f-40d6-8219-882d2133c50a)
 
