@@ -96,4 +96,19 @@ if __name__ == "__main__":
 ```
 ![image](https://github.com/user-attachments/assets/5fd4cdeb-7281-40e1-b7f1-12eb0830f1d1)
 
+## 3. NLTK’s `word_tokenize`
+
+NLTK’s pre-trained “Punkt” tokenizer handles many edge cases:
+```python
+import nltk
+from nltk.tokenize import word_tokenize
+
+nltk.download('punkt')   # only needed once
+text = "Dr. Smith isn't here. He'll come soon."
+tokens = word_tokenize(text)
+print(tokens)
+
+```
+###Outputs:
+![image](https://github.com/user-attachments/assets/58f942a8-59d6-4b53-a877-033ac28465d3)
 
