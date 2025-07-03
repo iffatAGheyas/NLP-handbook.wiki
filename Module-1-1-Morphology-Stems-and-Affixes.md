@@ -125,3 +125,22 @@ if __name__ == "__main__":
         print(f"{orig:<15} → {stem}")
 ```
 ![image](https://github.com/user-attachments/assets/8c7cfffb-7a68-4cf0-bff8-ac1b0729d07e)
+
+## 4. When to Lemmatize Instead
+
+For more accurate normalization, lemmatization uses vocabulary and part-of-speech:
+
+```python
+from nltk.stem import WordNetLemmatizer
+nltk.download('wordnet')
+nltk.download('averaged_perceptron_tagger')
+
+lemmatizer = WordNetLemmatizer()
+print(lemmatizer.lemmatize('running', pos='v'))  # → run
+print(lemmatizer.lemmatize('studies',  pos='n'))  # → study
+```
+![image](https://github.com/user-attachments/assets/a4d59add-52c2-46b9-9730-4aa98f3f6f95)
+
+Next
+Continue to 1.2 Tokenization: Regex & Rule-based Methods
+
