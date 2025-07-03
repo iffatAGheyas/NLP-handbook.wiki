@@ -68,3 +68,23 @@ for orig, stem in zip(tokens, stems):
     print(f"{orig:<15} → {stem}")
 ```
 ![image](https://github.com/user-attachments/assets/56bb44c4-0884-49cb-a799-fcd089832592)
+
+## 2. Using NLTK’s Stemmer Implementations
+
+NLTK provides established stemmers like the Porter and Snowball stemmers:
+```python
+import nltk
+from nltk.stem import PorterStemmer, SnowballStemmer
+
+nltk.download('punkt')  # for tokenization if needed
+
+words = ['running', 'happily', 'tested', 'kindness', 'cats', 'play']
+porter = PorterStemmer()
+snowball = SnowballStemmer('english')
+
+print("Word       Porter     Snowball")
+for w in words:
+    print(f"{w:10} {porter.stem(w):10} {snowball.stem(w):10}")
+
+```
+![image](https://github.com/user-attachments/assets/db09fc56-dbd2-475b-91e2-b4f8f28dcc44)
