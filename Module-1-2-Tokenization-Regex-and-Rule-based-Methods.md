@@ -165,3 +165,5 @@ if __name__ == "__main__":
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/0ee6f789-dc86-452f-a0a8-59521a174f02)
+
+Next: Continue to [1.2 Tokenization: Regex & Rule-based Methods](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-1-2-Tokenization-Regex-and-Rule-based-Methods)
