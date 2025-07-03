@@ -88,3 +88,40 @@ for w in words:
 
 ```
 ![image](https://github.com/user-attachments/assets/db09fc56-dbd2-475b-91e2-b4f8f28dcc44)
+## 3. Extending to Affix Lists
+
+You can maintain a custom affix list for domain-specific needs:
+```python
+# Affix Stemmer Example for Jupyter Notebook
+
+# 1. Define your custom affix‐replacement list
+AFFIXES = {
+    'ing':   '',    # running → runn
+    'ly':    '',    # happily → happi
+    'ed':    '',    # tested → test
+    'ization':'ize', # modernization → modernize
+    'ies':   'y'    # studies → study
+}
+
+# 2. Define the stemmer function
+def affix_stemmer(word):
+    """
+    Strip or replace domain-specific affixes if the remaining stem is ≥ 3 characters.
+    """
+    for affix, replacement in AFFIXES.items():
+        if word.endswith(affix) and len(word) - len(affix) >= 3:
+            return word[:-len(affix)] + replacement
+    return word
+
+# 3. Demo usage
+if __name__ == "__main__":
+    words = ['modernization', 'studies', 'running', 'happily', 'tested', 'cats']
+    stems = [affix_stemmer(w) for w in words]
+    
+    # Print side-by-side
+    print(f"{'Original':<15} → Stemmed")
+    print("-" * 28)
+    for orig, stem in zip(words, stems):
+        print(f"{orig:<15} → {stem}")
+```
+![image](https://github.com/user-attachments/assets/8c7cfffb-7a68-4cf0-bff8-ac1b0729d07e)
