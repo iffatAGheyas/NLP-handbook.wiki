@@ -117,3 +117,8 @@ save_tree_png_no_graphviz(trees[0], "images/module1_4_tree.png")
 
 ```
 ![image](https://github.com/user-attachments/assets/b82ae208-4b77-46fa-b608-a34270d88252)
+
+Continue to [Module 2: Probability and Statistics for NLP]()
+
+Copy
+Edit
