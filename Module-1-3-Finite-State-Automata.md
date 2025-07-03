@@ -67,3 +67,51 @@ if __name__ == "__main__":
 ![image](https://github.com/user-attachments/assets/05bdc02d-87e6-436a-9b7a-a462980b5e19)
 
 ## 2. Extending to NFAs
+![image](https://github.com/user-attachments/assets/2b20ef8e-940c-4e97-ba24-c2a45c90a339)
+```python
+from collections import defaultdict
+
+class NFA:
+    def __init__(self, states, alphabet, transitions, start, accepting):
+        self.states    = states
+        self.alphabet  = alphabet | {'ε'}
+        self.trans     = defaultdict(set, transitions)  # (state, symbol) → set of states
+        self.start     = start
+        self.accepting = accepting
+
+    def accepts(self, s: str) -> bool:
+        """Simulate NFA with ε-moves."""
+        current = {self.start}
+        # ε-closure
+        stack = list(current)
+        while stack:
+            q = stack.pop()
+            for r in self.trans[(q,'ε')]:
+                if r not in current:
+                    current.add(r); stack.append(r)
+        # consume input
+        for ch in s:
+            next_states = set()
+            for q in current:
+                next_states |= self.trans[(q,ch)]
+            # ε-closure on next_states
+            stack = list(next_states)
+            while stack:
+                q = stack.pop()
+                for r in self.trans[(q,'ε')]:
+                    if r not in next_states:
+                        next_states.add(r); stack.append(r)
+            current = next_states
+        return bool(current & self.accepting)
+
+# Example NFA for language: (ab|a)*
+nfa_trans = {
+    ('q0','a'): {'q0','q1'},
+    ('q1','b'): {'q0'},
+}
+nfa = NFA({'q0','q1'},{'a','b'}, nfa_trans, 'q0', {'q0'})
+print(nfa.accepts('abab'))  # True
+print(nfa.accepts('aba'))   # True
+print(nfa.accepts('abb'))   # False
+
+```
