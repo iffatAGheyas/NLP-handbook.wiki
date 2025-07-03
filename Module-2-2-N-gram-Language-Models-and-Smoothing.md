@@ -10,3 +10,4 @@ N-gram language models estimate the probability of a word given its \(n-1\) pred
 ---
 
 ## 1. N-gram Counts and MLE
+![image](https://github.com/user-attachments/assets/829402df-c765-4db8-9259-85618739cf8d)
