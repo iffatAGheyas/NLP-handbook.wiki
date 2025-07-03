@@ -114,3 +114,54 @@ print(tokens)
 ### Outputs
 ![image](https://github.com/user-attachments/assets/58f942a8-59d6-4b53-a877-033ac28465d3)
 
+## 4. Custom Rule-Based Tokenizer
+
+For domain-specific needs, you can build rule cascades. Example: split on whitespace, but merge multi-word keywords:
+
+```python
+# custom_rule_based_tokenizer_demo.py
+
+import re
+
+# 1. Define your domain-specific multi-word keyphrases
+KEYPHRASES = {
+    "natural language processing",
+    "machine learning"
+}
+
+def rule_based_tokenize(text):
+    """
+    Tokenize text by:
+      1. Lowercasing and merging any defined multi-word keyphrases with underscores
+      2. Splitting on word characters vs non-word/whitespace (simple regex)
+      3. Restoring spaces in merged keyphrases
+    """
+    # 1. Lowercase for consistent keyphrase detection
+    temp = text.lower()
+    
+    # 2. Merge each keyphrase into a single token using underscores
+    for phrase in KEYPHRASES:
+        merged = phrase.replace(" ", "_")
+        temp = temp.replace(phrase, merged)
+    
+    # 3. Tokenise: sequences of \w+ or any non-word non-space character
+    tokens = re.findall(r"\w+|[^\w\s]", temp)
+    
+    # 4. Restore spaces in keyphrases and return
+    return [token.replace("_", " ") for token in tokens]
+
+if __name__ == "__main__":
+    # Sample text
+    text = "Natural Language Processing and Machine Learning are fun!"
+    
+    # Tokenise
+    tokens = rule_based_tokenize(text)
+    
+    # Display results
+    print("Original text:")
+    print(text)
+    print("\nTokens:")
+    print(tokens)
+```
+### Output:
+![image](https://github.com/user-attachments/assets/0ee6f789-dc86-452f-a0a8-59521a174f02)
