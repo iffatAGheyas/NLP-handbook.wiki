@@ -57,3 +57,92 @@ print(step)
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/81445f27-bad3-4813-80d2-5fd6e0786e6f)
+
+## 3. Stripping Punctuation & Digits
+Remove all non-word characters (except spaces) and optionally digits:
+
+```python
+def remove_punct_digits(text: str, remove_digits: bool = True) -> str:
+    pattern = r'[^A-Za-z0-9\s]' if remove_digits else r'[^\w\s]'
+    return re.sub(pattern, ' ', text)
+
+# Demo
+raw = "Call me at (555) 123-4567."
+print(remove_punct_digits(raw))
+# → "Call me at  555  123 4567 "
+```
+### Output:
+
+![image](https://github.com/user-attachments/assets/a62d05c2-10dd-4daa-af87-fa1322ecc6aa)
+
+
+## 4. Collapsing Whitespace
+Convert multiple spaces/tabs/newlines into a single space and trim:
+
+```python
+def collapse_whitespace(text: str) -> str:
+    return re.sub(r'\s+', ' ', text).strip()
+
+# Demo
+raw = "This   is \n\t an   example."
+print(collapse_whitespace(raw))
+# → "This is an example."
+```
+### Output:
+![image](https://github.com/user-attachments/assets/7748f4b2-f5dc-45be-b7b8-6819be9da225)
+
+## 5. (Optional) Stop-word Removal
+Filter out high-frequency words that carry little meaning:
+
+```python
+import nltk
+from nltk.corpus import stopwords
+
+nltk.download('stopwords')
+STOP = set(stopwords.words('english'))
+
+def remove_stopwords(tokens: list[str]) -> list[str]:
+    return [t for t in tokens if t not in STOP]
+
+# Demo
+tokens = "this is an example showing the removal of stop words".split()
+print(remove_stopwords(tokens))
+# → ['example', 'showing', 'removal', 'stop', 'words']
+```
+
+### Output:
+![image](https://github.com/user-attachments/assets/cdc2ad79-3f2f-4b23-bf26-bfac6f30716a)
+
+## 6. Full Cleaning Pipeline
+Combine all steps into one function:
+
+```python
+def clean_and_tokenize(text: str, remove_digits: bool = True, remove_sw: bool = True):
+    # 1. Unicode & lowercase
+    text = lowercase(normalize_unicode(text))
+    # 2. HTML, URLs, emails
+    text = remove_urls_emails(remove_html(text))
+    # 3. Punctuation/digits
+    text = remove_punct_digits(text, remove_digits)
+    # 4. Whitespace
+    text = collapse_whitespace(text)
+    # 5. Tokenize
+    tokens = text.split()
+    # 6. Stop-words
+    if remove_sw:
+        tokens = remove_stopwords(tokens)
+    return tokens
+
+# Demo
+raw = "<div>Hello World! Visit https://ex.com.</div>"
+print(clean_and_tokenize(raw))
+# → ['hello', 'world', 'visit']
+```
+### Output:
+![image](https://github.com/user-attachments/assets/ad67e0c3-06b0-418b-a1d1-da50c0ca79db)
+
+Continue to [3.2 Stemming & Lemmatization]()
+
+
+
+
