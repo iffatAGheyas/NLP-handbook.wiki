@@ -39,3 +39,9 @@ print("Bigram MLE:", bi_prob)
 ```
 ### Output
 ![image](https://github.com/user-attachments/assets/790b9145-e3fd-40b7-98b3-595ab9667add)
+
+## 2. Laplace (Add-1) Smoothing
+To avoid zero probabilities for unseen events:
+![image](https://github.com/user-attachments/assets/6de1106e-378e-45f3-a383-b1fe0280678e)
+
+where _V_ is vocabulary size.
