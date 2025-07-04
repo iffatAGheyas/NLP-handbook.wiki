@@ -53,7 +53,7 @@ for text, pred in zip(tests, preds):
 ### Output
 ![image](https://github.com/user-attachments/assets/930f1347-8967-4cc5-ba9d-d5db50f20bdc)
 
-3. Inspecting Top Features
+## 3. Inspecting Top Features
 For a linear SVM, the learned coefficient vector 𝑤 indicates feature importance. Extract the top positive and negative features:
 ```python
 import numpy as np
