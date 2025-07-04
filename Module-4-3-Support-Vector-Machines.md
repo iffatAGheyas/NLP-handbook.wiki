@@ -79,3 +79,16 @@ for idx in top_ham:
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/0a946b19-d864-44c5-90c8-d8c29ae7ac15)
+
+## 4. (Optional) Kernel SVM
+For small datasets or non-linear patterns, sklearn.svm.SVC(kernel='rbf') can be used, but note it scales poorly on large sparse text data.
+```python
+from sklearn.svm import SVC
+model_rbf = make_pipeline(
+    TfidfVectorizer(),
+    SVC(kernel='rbf', C=1.0, gamma='scale')
+)
+# model_rbf.fit(docs, labels)
+
+```
+Continue to Module 4.4: Conditional Random Fields for Sequence Labeling
