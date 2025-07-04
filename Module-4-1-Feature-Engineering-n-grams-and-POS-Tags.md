@@ -125,4 +125,4 @@ print(Counter(pos_bigrams))
 ### Output:
 ![image](https://github.com/user-attachments/assets/b178779f-ae51-4b3d-8e84-5d1b26f71d3a)
 
-Continue to Module 4.2: Naïve Bayes Classifier
+Continue to [Module 4.2: Naïve Bayes Classifier](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-4-2-Naive-Bayes-Classifier)
