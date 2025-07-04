@@ -65,7 +65,7 @@ print(df_manual)
 - Stop-word filtering, n-grams, and min/max document frequency thresholds can be applied via `CountVectorizer` parameters.  
 - The BoW model ignores word order, syntax, and polysemy, but is simple and fast.  
 
-Continue to [3.4 TF–IDF Representation]()
+Continue to [3.4 TF–IDF Representation](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-3-4-TF-IDF-Representation)
 
 
 
