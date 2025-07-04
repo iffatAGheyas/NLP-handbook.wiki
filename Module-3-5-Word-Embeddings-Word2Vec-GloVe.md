@@ -165,4 +165,4 @@ for word, score in analogy:
 ### Output:
 ![image](https://github.com/user-attachments/assets/2881b005-1514-47fa-a479-bf6cdfea078a)
 
-Continue to Module 4: Classical Machine Learning for NLP
+Continue to [Module 4: Classical Machine Learning for NLP](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-4-Classical-Machine-Learning-for-NLP)
