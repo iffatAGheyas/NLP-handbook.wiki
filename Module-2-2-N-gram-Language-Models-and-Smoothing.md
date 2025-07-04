@@ -84,4 +84,5 @@ print(f"Perplexity = {pp:.2f}")
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/c027b583-d96e-47d3-a6bd-5dc8795a0e4f)
-Continue to [Module 2.3: Sequence Probability & Chain Rule]()
+
+Continue to [Module 2.3: Sequence Probability & Chain Rule](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-2-3-Sequence-Probability-and-Chain-Rule)
