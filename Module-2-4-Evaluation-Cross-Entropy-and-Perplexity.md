@@ -98,5 +98,5 @@ for sent in test_sentences:
 
 ![image](https://github.com/user-attachments/assets/8fa10fec-3542-469f-b405-dfa53127bba5)
 
-Continue to [Module 2.5: Naïve Bayes Text Classifier]()
+Continue to [Module 2.5: Naïve Bayes Text Classifier](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-2-5-Naive-Bayes-Text-Classification)
 
