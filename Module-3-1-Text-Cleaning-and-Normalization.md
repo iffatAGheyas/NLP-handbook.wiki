@@ -141,7 +141,7 @@ print(clean_and_tokenize(raw))
 ### Output:
 ![image](https://github.com/user-attachments/assets/ad67e0c3-06b0-418b-a1d1-da50c0ca79db)
 
-Continue to [3.2 Stemming & Lemmatization]()
+Continue to [3.2 Stemming & Lemmatization](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-3-2-Stemming-and-Lemmatization)
 
 
 
