@@ -67,6 +67,6 @@ print(f"Log-Probability = {logp:.4f}")
 ### Output:
 ![image](https://github.com/user-attachments/assets/968b9c44-e307-4f4b-b97f-1a4236454b40)
 
-Continue to [Module 2.4: Language Model Evaluation – Cross-Entropy & Perplexity]()
+Continue to [Module 2.4: Language Model Evaluation – Cross-Entropy & Perplexity](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-2-4-Evaluation-Cross-Entropy-and-Perplexity)
 
 
