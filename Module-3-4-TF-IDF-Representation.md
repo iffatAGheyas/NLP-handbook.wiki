@@ -71,7 +71,7 @@ for i, doc in enumerate(corpus, 1):
 - `smooth_idf=True` adds 1 to document frequencies to avoid division by zero.  
 - TF–IDF highlights terms that are frequent in a document but rare across the corpus.  
 
-Continue to [3.5 Word Embeddings (Word2Vec & GloVe)]()
+Continue to [3.5 Word Embeddings (Word2Vec & GloVe)](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-3-5-Word-Embeddings-Word2Vec-GloVe)
 
 
 
