@@ -50,3 +50,5 @@ Token 3 features: {'bias': 1.0, 'word.lower()': 'london', 'word.isupper()': Fals
 Labels: ['B-PER', 'O', 'O', 'B-LOC']
 
 ```
+## 3. Preparing a Toy Dataset
+
