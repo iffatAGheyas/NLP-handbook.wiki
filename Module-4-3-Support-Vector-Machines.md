@@ -91,4 +91,4 @@ model_rbf = make_pipeline(
 # model_rbf.fit(docs, labels)
 
 ```
-Continue to Module 4.4: Conditional Random Fields for Sequence Labeling
+Continue to [Module 4.4: Conditional Random Fields for Sequence Labeling](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-4-4-Conditional-Random-Fields-for-Sequence-Labeling)
