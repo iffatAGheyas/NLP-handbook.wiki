@@ -113,4 +113,4 @@ for txt in test_texts:
 
 ![image](https://github.com/user-attachments/assets/ab0fe7f4-9f93-4e4d-99c9-25225593d17e)
 
-Continue to [Module 3: Neural Network Fundamentals]()
+Continue to [Module 3: Neural Network Fundamentals](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-3-Text-Preprocessing-and-Representations)
