@@ -59,3 +59,44 @@ for (prev, curr), p in top5:
 ### Output:
 
 ![image](https://github.com/user-attachments/assets/5bd9845d-017a-4f05-b59a-1932990a3758)
+
+## 2. Cross-Entropy & Perplexity Functions
+
+```python
+def cross_entropy(sentence, bi_probs, unigrams, V):
+    tokens = sentence.split()
+    N = len(tokens)
+    # P(w1) approximated by unigram MLE
+    p1 = unigrams[tokens[0]] / sum(unigrams.values())
+    log_prob = math.log(p1)
+    # Chain rule for the rest
+    for prev, curr in zip(tokens, tokens[1:]):
+        p = bi_probs.get((prev, curr), 1/V)
+        log_prob += math.log(p)
+    return -log_prob / N
+
+def perplexity(sentence, bi_probs, unigrams, V):
+    H = cross_entropy(sentence, bi_probs, unigrams, V)
+    return math.exp(H)
+
+# Demo on test sentences
+test_sentences = [
+    "the cat sat on the log",
+    "the dog sees the cat"
+]
+
+for sent in test_sentences:
+    H   = cross_entropy(sent, bi_probs, unigrams, V)
+    PPL = perplexity(sent, bi_probs, unigrams, V)
+    print(f"Sentence: '{sent}'")
+    print(f"Cross-Entropy = {H:.3f}")
+    print(f"Perplexity    = {PPL:.3f}\n")
+
+```
+
+### Output:
+
+![image](https://github.com/user-attachments/assets/8fa10fec-3542-469f-b405-dfa53127bba5)
+
+Continue to [Module 2.5: Naïve Bayes Text Classifier]()
+
