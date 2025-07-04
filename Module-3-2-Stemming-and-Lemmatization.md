@@ -128,6 +128,6 @@ print("Lemmas:", lemmas)
 ![image](https://github.com/user-attachments/assets/64bd8a1b-1df9-4082-b6ed-1dc4653ceda5)
 
 
-Continue to [3.3 Bag-of-Words & Count Vectors]()
+Continue to [3.3 Bag-of-Words & Count Vectors](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-3-3-Bag-of-Words-and-Count-Vectors)
 
 
