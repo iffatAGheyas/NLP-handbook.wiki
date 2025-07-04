@@ -83,3 +83,4 @@ print(f"Precision={precision:.2f}, Recall={recall:.2f}, F1={f1:.2f}")
 TP=1, FP=1, FN=1, TN=1
 Precision=0.50, Recall=0.50, F1=0.50
 ```
+Continue to [Module 5: Neural Network Fundamentals] (https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-5-Neural-Network-Fundamentals)
