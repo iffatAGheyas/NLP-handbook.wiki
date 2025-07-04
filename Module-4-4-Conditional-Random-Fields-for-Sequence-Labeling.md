@@ -285,6 +285,6 @@ print("Predicted Tags:", y_pred[0])
 Input Sentence: ['Alice', 'visited', 'Paris']
 Predicted Tags: ['B-PER' 'O' 'B-ORG']
 ```
-Continue to Module 4.5: Evaluation Metrics – Precision, Recall & F₁-Score
+Continue to [Module 4.5: Evaluation Metrics – Precision, Recall & F₁-Score](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-4-5-Evaluation-Precision-Recall-and-F1-Score)
 
 
