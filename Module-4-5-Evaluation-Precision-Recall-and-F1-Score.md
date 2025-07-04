@@ -56,3 +56,30 @@ print("Micro-avg F1:", f1_score(y_true, y_pred, average='micro'))
 ```
 ### Output:
 ![image](https://github.com/user-attachments/assets/922e7404-171f-4a88-a18f-1a8a0b0261b0)
+
+## 2. Manual Computation Example
+For deeper understanding, metrics can be computed by hand:
+
+```python
+# Example predictions
+y_true = ['spam', 'spam', 'ham', 'ham']
+y_pred = ['spam', 'ham',  'ham', 'spam']
+
+# 1. Count TP, FP, FN, TN for 'spam'
+TP = sum(1 for t, p in zip(y_true, y_pred) if t=='spam' and p=='spam')
+FP = sum(1 for t, p in zip(y_true, y_pred) if t=='ham' and p=='spam')
+FN = sum(1 for t, p in zip(y_true, y_pred) if t=='spam' and p=='ham')
+TN = sum(1 for t, p in zip(y_true, y_pred) if t=='ham' and p=='ham')
+
+precision = TP / (TP + FP) if TP + FP > 0 else 0
+recall    = TP / (TP + FN) if TP + FN > 0 else 0
+f1        = 2 * precision * recall / (precision + recall) if precision + recall > 0 else 0
+
+print(f"TP={TP}, FP={FP}, FN={FN}, TN={TN}")
+print(f"Precision={precision:.2f}, Recall={recall:.2f}, F1={f1:.2f}")
+```
+### Output:
+```text
+TP=1, FP=1, FN=1, TN=1
+Precision=0.50, Recall=0.50, F1=0.50
+```
