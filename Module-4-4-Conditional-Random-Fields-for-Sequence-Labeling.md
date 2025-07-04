@@ -52,19 +52,29 @@ Labels: ['B-PER', 'O', 'O', 'B-LOC']
 ```
 ## 3. Preparing a Toy Dataset
 ```python
-# Each sentence is a list of (word, tag) tuples
+# Original train_sents: list of (word, tag) tuples
 train_sents = [
     [('John','B-PER'), ('lives','O'), ('in','O'), ('London','B-LOC')],
     [('Mary','B-PER'), ('works','O'), ('at','O'), ('Google','B-ORG')],
 ]
+
+# Build X_train by passing only the words to sent2features()
+X_train = [
+    sent2features([ word for word, tag in sent ]) 
+    for sent in train_sents
+]
+y_train = [ sent2labels(sent) for sent in train_sents ]
+
+# Likewise for test:
 test_sents = [
     [('Alice','B-PER'), ('visited','O'), ('Paris','B-LOC')],
 ]
+X_test = [
+    sent2features([ word for word, tag in sent ]) 
+    for sent in test_sents
+]
+y_test  = [ sent2labels(sent) for sent in test_sents ]
 
-X_train = [sent2features(s) for s in train_sents]
-y_train = [sent2labels(s)   for s in train_sents]
-X_test  = [sent2features(s) for s in test_sents]
-y_test  = [sent2labels(s)   for s in test_sents]
 ```
 ## 4. Training and Prediction
 ```python
@@ -84,3 +94,11 @@ y_pred = crf.predict(X_test)
 print("Input Sentence:", [w for w,_ in test_sents[0]])
 print("Predicted Tags:", y_pred[0])
 ```
+### Output:
+```text
+Input Sentence: ['Alice', 'visited', 'Paris']
+Predicted Tags: ['B-PER' 'O' 'B-ORG']
+```
+Continue to Module 4.5: Evaluation Metrics – Precision, Recall & F₁-Score
+
+
