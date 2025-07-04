@@ -1,6 +1,6 @@
 # Module 4.4: Conditional Random Fields for Sequence Labeling
 
-Conditional Random Fields (CRFs) are discriminative probabilistic graphical models used to predict a sequence of labels for a sequence of input tokens. They model the conditional probability \(P(\mathbf{y}\mid \mathbf{x})\) directly, allowing arbitrary, overlapping features of the input without making independence assumptions about the observed sequence.
+![image](https://github.com/user-attachments/assets/4d867461-33eb-4b20-a83b-dbfe9025bada)
 
 ---
 
