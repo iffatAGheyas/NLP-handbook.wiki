@@ -100,4 +100,4 @@ for text in tests:
 ### Output:
 ![image](https://github.com/user-attachments/assets/b035f5f8-e14a-4ce9-a1fe-c2a328394971)
 
-Continue to Module 4.3: Support Vector Machines
+Continue to [Module 4.3: Support Vector Machines](https://github.com/iffatAGheyas/NLP-handbook/wiki/Module-4-3-Support-Vector-Machines)
